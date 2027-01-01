@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a second-year Ph.D. student in [Quantitative Biomedical Science](https://geiselmed.dartmouth.edu/qbs/) at Dartmouth College, advised by Chengxiang Qiu in the [Qiu Lab](https://sites.dartmouth.edu/qiulab/). My research focuses on developing statistical and machine (deep) learning methods to solve problems in computational genomics and systems biology, with particular interest in developmental study, transcriptional regulation, spatial transcriptomics, and multi-omics analysis at the single-cell level.
+I am a second-year Ph.D. student in [Quantitative Biomedical Science](https://geiselmed.dartmouth.edu/qbs/) at Dartmouth College, advised by Dr. Chengxiang Qiu in the [Qiu Lab](https://sites.dartmouth.edu/qiulab/). My research focuses on developing statistical and machine (deep) learning methods to solve problems in computational genomics and systems biology, with particular interest in developmental study, transcriptional regulation, spatial transcriptomics, and multi-omics analysis at the single-cell level.
 
 Previously, I received my M.S. in Biostatistics (Modeling and Methods pathway) from the University of Washington and my B.S. in Data Science (Concentration: Genomics; Minor: Mathematics) from New York University Shanghai.
 

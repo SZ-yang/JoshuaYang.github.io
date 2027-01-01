@@ -3,7 +3,7 @@ title: "Common viral infections seed regionally distinct resident memory T cells
 collection: publications
 category: preprints
 permalink: /publication/2026-09-27-cns-resident-memory-t-cells
-excerpt: 'We profile CD8⁺ T cells across regions of the human central nervous system and find resident memory T cells specific for common viruses, with cell states that depend most strongly on anatomical location.'
+excerpt: ''
 date: 2026-09-27
 venue: 'bioRxiv'
 paperurl: 'https://doi.org/10.64898/2026.09.21.753190'

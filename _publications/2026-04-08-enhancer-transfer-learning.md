@@ -3,7 +3,7 @@ title: "Evolutionary transfer learning enables organism-wide inference of mammal
 collection: publications
 category: preprints
 permalink: /publication/2026-04-08-enhancer-transfer-learning
-excerpt: 'We profile chromatin accessibility in 3.9 million nuclei across mouse development and train STEAM, a deep learning model that uses enhancer orthologs from 241 mammalian genomes to predict cell class-specific enhancers across mammals.'
+excerpt: ''
 date: 2026-04-08
 venue: 'bioRxiv'
 paperurl: 'https://doi.org/10.64898/2026.04.07.717039'
